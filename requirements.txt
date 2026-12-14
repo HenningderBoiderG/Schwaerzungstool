@@ -1,0 +1,13 @@
+# Kern (lokale Verarbeitung, keine externen Dienste)
+# PyMuPDF bewusst auf 1.26.5 fixiert: 2.x/MuPDF 1.28 verschiebt nach apply_redactions
+# nachfolgenden Text (Regressionstest: tests/test_documents.py::TestPdf::test_layout_not_shifted)
+pymupdf==1.26.5
+python-docx>=1.1
+openpyxl>=3.1
+lxml>=5.0
+pillow>=10.0
+phonenumbers>=8.13
+pytesseract>=0.3.10
+# Oberfläche
+streamlit>=1.40
+pandas>=2.0

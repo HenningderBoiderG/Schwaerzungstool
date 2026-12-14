@@ -1,0 +1,14 @@
+[server]
+# Nur lokal erreichbar. Für Betrieb auf eigenem Server bewusst ändern (und TLS/Authentifizierung davorschalten).
+address = "localhost"
+maxUploadSize = 200
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[logger]
+level = "warning"
+
+[client]
+toolbarMode = "minimal"

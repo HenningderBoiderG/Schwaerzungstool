@@ -1,0 +1,4 @@
+# KI-Erkennung über die Claude API (nur wenn ausdrücklich aktiviert)
+anthropic>=2.21
+# Zusätzliche Namenserkennung über spaCy (danach: python -m spacy download de_core_news_lg)
+spacy>=3.7

@@ -1,0 +1,51 @@
+{
+  "categories": {
+    "phone": true,
+    "email": true,
+    "bank": true,
+    "name": true,
+    "salutation": true,
+    "address": true,
+    "birthdate": true,
+    "id_number": true
+  },
+  "thresholds": {
+    "auto": 0.8,
+    "minimum": 0.4,
+    "very_high": 0.95
+  },
+  "ocr": {
+    "mode": "auto",
+    "language": "deu+eng",
+    "dpi": 300,
+    "min_text_chars": 25,
+    "min_word_confidence": 30
+  },
+  "llm": {
+    "enabled": false,
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "max_chars_per_request": 12000,
+    "mask_structured_before_sending": true,
+    "timeout_s": 120.0
+  },
+  "privacy": {
+    "remove_comments": false,
+    "accept_tracked_changes": true,
+    "scrub_metadata": true,
+    "remove_embedded_files": true,
+    "replace_embedded_images": false,
+    "replacement_style": "block",
+    "salutation_include_greeting": true
+  },
+  "use_spacy": true,
+  "spacy_model": "de_core_news_lg",
+  "propagate_known_values": true,
+  "redact_uncertain": false,
+  "custom_terms": [
+    "Projekt Falke"
+  ],
+  "allow_list": [
+    "Musterfirma GmbH"
+  ]
+}
